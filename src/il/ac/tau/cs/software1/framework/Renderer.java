@@ -2,8 +2,15 @@ package il.ac.tau.cs.software1.framework;
 
 import java.util.*;
 
+import static org.lwjgl.opengl.GL11.GL_BLEND;
+import static org.lwjgl.opengl.GL11.GL_ONE_MINUS_SRC_ALPHA;
+import static org.lwjgl.opengl.GL11.GL_SRC_ALPHA;
+import static org.lwjgl.opengl.GL11.glBlendFunc;
+import static org.lwjgl.opengl.GL11.glClearColor;
+import static org.lwjgl.opengl.GL11.glEnable;
 import static org.lwjgl.opengl.GL33.*;
 
+import il.ac.tau.cs.software1.constants.TextureName;
 import il.ac.tau.cs.software1.math.*;
 
 /*
@@ -16,7 +23,7 @@ public class Renderer {
 	
 	private DrawableRectangle drawableRectangle;
 	private Shader shader;
-	private Map<String, Texture> textures = new HashMap<>();
+	private Map<TextureName, Texture> textures = new HashMap<>();
 	
 	private int screenWidth;
 	private int screenHeight;
@@ -29,6 +36,7 @@ public class Renderer {
 	}
 	
 	public void init() {
+		// TODO: figure this out
 		drawableRectangle = new DrawableRectangle();
 		shader = new Shader();
 		
@@ -51,7 +59,7 @@ public class Renderer {
 		this.fillColor(r / 255.f, g / 255.f, b / 255.f);
 	}
 	
-	public void drawRectangle(String textureName, Vector2 position, Vector2 scale) {
+	public void drawRectangle(TextureName textureName, Vector2 position, Vector2 scale) {
 		shader.use();
 		shader.setUniform("diffuseImage", 0);
 		shader.setUniform("offset", position);
@@ -60,7 +68,7 @@ public class Renderer {
 		drawableRectangle.render();
 	}
 		
-	public void addTexture(String name, String imagePath) {
+	public void addTexture(TextureName name, String imagePath) {
 		textures.put(name, new Texture(imagePath));
 	}
 

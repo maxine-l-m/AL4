@@ -4,7 +4,7 @@ import il.ac.tau.cs.software1.core.*;
 
 import il.ac.tau.cs.software1.components.ImageComponent;
 import il.ac.tau.cs.software1.constants.SizesConstants;
-import il.ac.tau.cs.software1.constants.TextureNames;
+import il.ac.tau.cs.software1.constants.TextureName;
 import il.ac.tau.cs.software1.math.Vector2;
 
 public class PacmanPlayer extends PacmanGameObject {
@@ -12,7 +12,7 @@ public class PacmanPlayer extends PacmanGameObject {
 	protected int score = 0;
 
 	public PacmanPlayer(GridPosition initialPosition) {
-		super(initialPosition, new ImageComponent(TextureNames.player));
+		super(initialPosition, new ImageComponent(TextureName.player));
 		// transformComponent.scale.multiply(2.f);
 	}
 

@@ -3,7 +3,7 @@ package il.ac.tau.cs.software1.pacman;
 import java.util.*;
 
 import il.ac.tau.cs.software1.constants.SizesConstants;
-import il.ac.tau.cs.software1.constants.TextureNames;
+import il.ac.tau.cs.software1.constants.TextureName;
 import il.ac.tau.cs.software1.core.*;
 import il.ac.tau.cs.software1.framework.*;
 import il.ac.tau.cs.software1.math.*;
@@ -22,11 +22,11 @@ public class PacmanGameApplication implements IGameLogic {
 	
 	public void init() {
 		// Load texture assets
-		Renderer.getInstance().addTexture(TextureNames.cat, "resources/textures/Cat03.jpg");
-		Renderer.getInstance().addTexture(TextureNames.player, "resources/textures/kenney_tiny-dungeon/Tiles/tile_0112.png");
-		Renderer.getInstance().addTexture(TextureNames.wall, "resources/textures/kenney_tiny-dungeon/Tiles/tile_0040.png");
-		Renderer.getInstance().addTexture(TextureNames.bonusDot, "resources/textures/kenney_tiny-dungeon/Tiles/tile_0101.png");
-		Renderer.getInstance().addTexture(TextureNames.bonusCherry, "resources/textures/kenney_tiny-dungeon/Tiles/tile_0115.png"); //IMAGE FOR CHERRY BONUS
+		Renderer.getInstance().addTexture(TextureName.cat, "resources/textures/Cat03.jpg");
+		Renderer.getInstance().addTexture(TextureName.player, "resources/textures/kenney_tiny-dungeon/Tiles/tile_0112.png");
+		Renderer.getInstance().addTexture(TextureName.wall, "resources/textures/kenney_tiny-dungeon/Tiles/tile_0040.png");
+		Renderer.getInstance().addTexture(TextureName.bonusDot, "resources/textures/kenney_tiny-dungeon/Tiles/tile_0101.png");
+		Renderer.getInstance().addTexture(TextureName.bonusCherry, "resources/textures/kenney_tiny-dungeon/Tiles/tile_0115.png"); //IMAGE FOR CHERRY BONUS
 		
 		// Read scene
 		objects = PacmanSceneReader.readScene("resources/scenes/second.txt");
