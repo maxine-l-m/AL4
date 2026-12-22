@@ -4,6 +4,7 @@ import java.io.*;
 import java.util.*;
 
 import il.ac.tau.cs.software1.constants.SizesConstants;
+import il.ac.tau.cs.software1.gameObjects.*;
 
 public class PacmanSceneReader {
 

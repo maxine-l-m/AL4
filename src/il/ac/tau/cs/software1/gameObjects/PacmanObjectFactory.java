@@ -1,4 +1,6 @@
-package il.ac.tau.cs.software1.pacman;
+package il.ac.tau.cs.software1.gameObjects;
+
+import il.ac.tau.cs.software1.pacman.GridPosition;
 
 public class PacmanObjectFactory {
 	

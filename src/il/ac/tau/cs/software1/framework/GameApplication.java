@@ -12,7 +12,6 @@ public class GameApplication {
 	private int fps;
 	
 	private double lastTime = 0.0;
-	private double currTime = 0.0;
 
 	
 	public GameApplication(IGameLogic gameLogic, int screenWidth, int screenHeight, String windowTitle, int fps) {
@@ -21,7 +20,6 @@ public class GameApplication {
 		window = new GameWindow(screenWidth, screenHeight, windowTitle);
 		Renderer.getInstance().init();
 		lastTime = glfwGetTime();
-		currTime = glfwGetTime();
 	}
 	
 	public GameApplication(IGameLogic gameLogic, int screenWidth, int screenHeight, String windowTitle) {
@@ -33,7 +31,7 @@ public class GameApplication {
 		
 		
 		while (window.shouldRun()) {
-			currTime = glfwGetTime();
+			double currTime = glfwGetTime();
 			
 			if ((currTime - lastTime) < 1.0 / fps) continue; 
 						
@@ -49,7 +47,7 @@ public class GameApplication {
 			gameLogic.render();
 			window.endRender();
 			
-			lastTime = glfwGetTime();
+			lastTime = currTime;
 			
 			if (gameLogic.wantsToQuit()) break;
 		}

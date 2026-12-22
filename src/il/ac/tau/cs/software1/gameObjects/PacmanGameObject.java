@@ -1,9 +1,10 @@
-package il.ac.tau.cs.software1.pacman;
+package il.ac.tau.cs.software1.gameObjects;
 
 import il.ac.tau.cs.software1.components.ImageComponent;
 import il.ac.tau.cs.software1.constants.SizesConstants;
 import il.ac.tau.cs.software1.core.*;
 import il.ac.tau.cs.software1.math.*;
+import il.ac.tau.cs.software1.pacman.GridPosition;
 
 public abstract class PacmanGameObject extends GameObject {
 

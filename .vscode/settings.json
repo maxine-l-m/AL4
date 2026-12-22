@@ -5,5 +5,6 @@
     "cSpell.words": [
         "kenney",
         "Pacman"
-    ]
+    ],
+    "java.format.settings.url": ".vscode/java-formatter.xml"
 }
