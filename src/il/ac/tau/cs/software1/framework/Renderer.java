@@ -8,7 +8,6 @@ import static org.lwjgl.opengl.GL11.GL_SRC_ALPHA;
 import static org.lwjgl.opengl.GL11.glBlendFunc;
 import static org.lwjgl.opengl.GL11.glClearColor;
 import static org.lwjgl.opengl.GL11.glEnable;
-import static org.lwjgl.opengl.GL33.*;
 
 import il.ac.tau.cs.software1.constants.TextureName;
 import il.ac.tau.cs.software1.math.*;

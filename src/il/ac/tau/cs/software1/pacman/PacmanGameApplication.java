@@ -8,7 +8,6 @@ import il.ac.tau.cs.software1.core.*;
 import il.ac.tau.cs.software1.core.listenerInterfaces.*;
 import il.ac.tau.cs.software1.framework.*;
 import il.ac.tau.cs.software1.gameObjects.*;
-import il.ac.tau.cs.software1.math.*;
 
 public final class PacmanGameApplication implements IGameLogic, IPacmanGameState {
 	private boolean shouldQuit = false;

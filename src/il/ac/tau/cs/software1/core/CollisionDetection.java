@@ -3,7 +3,6 @@ package il.ac.tau.cs.software1.core;
 import java.util.*;
 import java.util.function.Predicate;
 
-import il.ac.tau.cs.software1.core.*;
 import il.ac.tau.cs.software1.math.*;
 
 public class CollisionDetection {
