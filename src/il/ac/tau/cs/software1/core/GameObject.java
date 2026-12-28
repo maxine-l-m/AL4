@@ -11,7 +11,6 @@ public abstract class GameObject {
 	
 	private boolean shouldDelete = false;
 	
-	public abstract void update();
 	
 	public void render() {
 		if (imageComponent != null) {
@@ -21,10 +20,6 @@ public abstract class GameObject {
 	
 	public TransformComponent getTransformComponent() {
 		return transformComponent;
-	}
-	
-	public VelocityComponent getVelocityComponent() {
-		return velocityComponent;
 	}
 	
 	public void onHit(GameObject other) {

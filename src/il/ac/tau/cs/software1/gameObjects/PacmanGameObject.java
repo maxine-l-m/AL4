@@ -17,10 +17,6 @@ public abstract class PacmanGameObject extends GameObject {
 		snapTransformToGrid();
 	}
 
-	@Override
-	public void update() {
-
-	}
 
 	protected void snapTransformToGrid() {
 		transformComponent.position = new Vector2(

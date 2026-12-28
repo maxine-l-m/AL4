@@ -25,6 +25,7 @@ public class PacmanSceneReader {
 			reader.close();
 
 		} catch (IOException e) {
+			// TODO: do we really want this?
 			e.printStackTrace();
 		}
 
@@ -41,14 +42,21 @@ public class PacmanSceneReader {
 	}
 
 	private static PacmanGameObject parseCharOrNull(char c, GridPosition location) {
-		return switch (c) {
-			case 'x' -> PacmanObjectFactory.spawnObstacle(location);
-			case 'P' -> PacmanObjectFactory.spawnPlayer(location);
-			case '+' -> PacmanObjectFactory.spawnBonusDot(location);
-			case 'C' -> PacmanObjectFactory.spawnBonusCherry(location);
-			case ' ' -> null;
-			default -> throw new Error("Invalid character in scene: '" + c + "'");
-		};
+		switch (c) {
+		case 'x':
+			return PacmanObjectFactory.spawnObstacle(location);
+		case 'P':
+			return PacmanObjectFactory.spawnPlayer(location);
+		case '+':
+			return PacmanObjectFactory.spawnBonusDot(location);
+		case 'C':
+			return PacmanObjectFactory.spawnBonusCherry(location);
+		case ' ':
+			return null;
+		default:
+			throw new Error("Invalid character in scene: '" + c + "'");
+		}
+
 	};
 
 }
